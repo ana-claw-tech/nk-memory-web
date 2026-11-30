@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#f1f5f2">
+    <title>NK Memory · 网页学习</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./styles.css?v=99705f3a88">
+    <link rel="stylesheet" href="./web.css?v=99705f3a88">
+    <script type="module" src="./main.js?v=99705f3a88"></script>
+  </head>
+  <body>
+    <noscript>NK Memory 需要启用 JavaScript。</noscript>
+    <div id="workspace-view" class="workspace">
+      <aside id="project-sidebar" class="project-sidebar" aria-label="学习导航">
+        <div class="sidebar-head">
+          <div class="brand-lockup">
+            <span class="brand-mark small" aria-hidden="true">NK</span>
+            <div>
+              <strong>NK Memory</strong>
+              <span>网页学习</span>
+            </div>
+          </div>
+          <button class="icon-button mobile-only" type="button" data-action="close-sidebar" aria-label="关闭导航" title="关闭导航">×</button>
+        </div>
+        <nav id="learn-nav" class="learn-nav" aria-label="学习"></nav>
+        <footer class="account-strip">
+          <div>
+            <strong>本机浏览器</strong>
+            <span id="storage-note">数据只存在这里，不上传</span>
+          </div>
+        </footer>
+      </aside>
+      <div id="sidebar-scrim" class="sidebar-scrim" data-action="close-sidebar" hidden></div>
+      <main class="studio-main">
+        <header class="studio-toolbar">
+          <button class="icon-button mobile-only" type="button" data-action="open-sidebar" aria-label="打开导航" title="打开导航">☰</button>
+        </header>
+        <section id="learn-view" class="learn-view" aria-label="学习"></section>
+      </main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
