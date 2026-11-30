@@ -7,8 +7,12 @@
 
 export const PACK_LIMITS = {
   maxZipBytes: 50 * 1024 * 1024,
-  // 499 audio files plus notes.tsv and project.json.
-  maxEntries: 501,
+  // Up to 2000 audio files plus notes.tsv, project.json and progress.json.
+  // Entry count is not the bomb guard (the byte limits are); it only bounds
+  // the per-file work. 2026-11-30: raised from 501 so a 261-word deck with
+  // word + example audio (522 files) fits one pack. Packs over 501 entries
+  // need a Mini Program build that carries this value.
+  maxEntries: 2003,
   maxTotalBytes: 200 * 1024 * 1024,
 };
 
